@@ -1,0 +1,22 @@
+kolom,tipe_data,missing_count,deskripsi
+pesanan_id,object,0,Primary key / grain utama (1 baris = 1 pesanan)
+pelanggan_id,object,0,FK ke pelanggan_etl
+gerai_id,object,0,FK ke gerai_etl
+tanggal,object,0,Tanggal transaksi pesanan
+status,object,0,Status operasional pesanan
+updated_at,object,0,Waktu pembaruan terakhir pesanan
+tahun_bulan,object,0,Fitur waktu turunan format YYYY-MM
+jumlah_baris_item,int64,0,Agregasi jumlah baris item pada detail_pesanan_etl
+total_produk_unik,int64,0,Agregasi jumlah produk unik per pesanan
+total_kuantitas,int64,0,Agregasi total kuantitas barang per pesanan
+total_subtotal_estimasi,float64,0,Agregasi subtotal_estimasi per pesanan
+jumlah_outlier_harga_satuan,int64,0,Agregasi jumlah item ber-flag outlier IQR atas
+nama_gerai,object,0,Atribut hasil integrasi dari gerai_etl
+asal_norm,object,0,Kota asal gerai ternormalisasi
+tujuan_norm,object,0,Kota tujuan pelanggan ternormalisasi
+status_rute,object,0,Status kecocokan rute vs tarif_ongkir_etl (TERPETAKAN/BELUM_TERPETAKAN)
+jumlah_ulasan_gp,int64,0,"Agregasi jumlah ulasan pada pasangan (gerai_id, pelanggan_id)"
+rata_rating_gp,float64,152,"Agregasi rata-rata rating pada pasangan (gerai_id, pelanggan_id)"
+ada_ulasan_gp,int64,0,"Flag turunan (1 jika ada ulasan pasangan gerai-pelanggan, else 0)"
+ada_outlier_harga,int64,0,"Flag turunan (1 jika ada outlier harga satuan, else 0)"
+rata_nilai_per_item,float64,0,Calculated feature: total_subtotal_estimasi / total_kuantitas
