@@ -1,0 +1,74 @@
+[
+  {
+    "tabel": "kategori",
+    "baris_before": 8,
+    "baris_after": 8,
+    "kolom_before": 3,
+    "kolom_after": 3,
+    "missing_after": 0,
+    "gagal_parse_dt": 0
+  },
+  {
+    "tabel": "produk",
+    "baris_before": 50,
+    "baris_after": 50,
+    "kolom_before": 5,
+    "kolom_after": 6,
+    "missing_after": 0,
+    "gagal_parse_dt": 0
+  },
+  {
+    "tabel": "gerai",
+    "baris_before": 12,
+    "baris_after": 12,
+    "kolom_before": 4,
+    "kolom_after": 5,
+    "missing_after": 0,
+    "gagal_parse_dt": 0
+  },
+  {
+    "tabel": "pelanggan",
+    "baris_before": 60,
+    "baris_after": 60,
+    "kolom_before": 5,
+    "kolom_after": 6,
+    "missing_after": 0,
+    "gagal_parse_dt": 0
+  },
+  {
+    "tabel": "pesanan",
+    "baris_before": 300,
+    "baris_after": 300,
+    "kolom_before": 6,
+    "kolom_after": 7,
+    "missing_after": 0,
+    "gagal_parse_dt": 0
+  },
+  {
+    "tabel": "detail_pesanan",
+    "baris_before": 642,
+    "baris_after": 642,
+    "kolom_before": 5,
+    "kolom_after": 7,
+    "missing_after": 0,
+    "gagal_parse_dt": 0
+  },
+  {
+    "tabel": "tarif_ongkir",
+    "baris_before": 50,
+    "baris_after": 50,
+    "kolom_before": 6,
+    "kolom_after": 9,
+    "missing_after": 0,
+    "gagal_parse_dt": 0
+  },
+  {
+    "tabel": "ulasan",
+    "baris_before": 400,
+    "baris_after": 400,
+    "kolom_before": 10,
+    "kolom_after": 11,
+    "missing_after": 0,
+    "gagal_parse_dt": 0
+  }
+]
