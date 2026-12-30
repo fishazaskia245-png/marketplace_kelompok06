@@ -1,0 +1,50 @@
+{
+  "kategori": {
+    "rows": 8,
+    "cols": 3,
+    "missing": 0,
+    "sha256_12": "96cc45145c5a"
+  },
+  "produk": {
+    "rows": 50,
+    "cols": 5,
+    "missing": 0,
+    "sha256_12": "22bfb471af51"
+  },
+  "gerai": {
+    "rows": 12,
+    "cols": 5,
+    "missing": 0,
+    "sha256_12": "6f3101b86479"
+  },
+  "pelanggan": {
+    "rows": 60,
+    "cols": 6,
+    "missing": 0,
+    "sha256_12": "3c780d3ae76a"
+  },
+  "pesanan": {
+    "rows": 300,
+    "cols": 7,
+    "missing": 0,
+    "sha256_12": "5f1f3819400b"
+  },
+  "detail_pesanan": {
+    "rows": 642,
+    "cols": 7,
+    "missing": 0,
+    "sha256_12": "692ca4a6f925"
+  },
+  "tarif_ongkir": {
+    "rows": 50,
+    "cols": 9,
+    "missing": 0,
+    "sha256_12": "20c92b1053ef"
+  },
+  "ulasan": {
+    "rows": 400,
+    "cols": 11,
+    "missing": 0,
+    "sha256_12": "f45e0620bbd6"
+  }
+}
